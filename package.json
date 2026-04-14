@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-recommandation",
+  "version": "1.0.0",
+  "description": "India Portfolio Advisor AI v3 - Live Prices, RSI, MA, Technical Analysis",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
